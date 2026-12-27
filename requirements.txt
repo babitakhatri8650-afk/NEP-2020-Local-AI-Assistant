@@ -1,0 +1,12 @@
+ollama
+streamlit
+pypdf
+sentence-transformers
+faiss-cpu
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+psutil
+openpyxl

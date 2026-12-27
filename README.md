@@ -72,7 +72,7 @@ Reducate_AI_Assignment/
 ### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone git clone https://github.com/babitakhatri8650-afk/NEP-2020-Local-AI-Assistant.git
 cd Reducate_AI_Assignment
 ```
 
